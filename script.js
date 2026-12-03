@@ -66,55 +66,6 @@ document.querySelectorAll('.nav-links a').forEach(link => {
     });
 });
 
-// Project Filtering
-const filterBtns = document.querySelectorAll('.filter-btn');
-const projectCards = document.querySelectorAll('.project-card');
-const comingSoon = document.querySelector('.coming-soon');
-
-// Hide coming soon text initially if there are projects
-if (comingSoon && projectCards.length > 0) {
-    comingSoon.style.display = 'none';
-}
-
-filterBtns.forEach(btn => {
-    btn.addEventListener('click', () => {
-        // Remove active class from all buttons
-        filterBtns.forEach(b => b.classList.remove('active'));
-        // Add active class to clicked button
-        btn.classList.add('active');
-
-        const filterValue = btn.getAttribute('data-filter');
-        let visibleCount = 0;
-
-        projectCards.forEach(card => {
-            if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
-                card.style.display = 'flex';
-                visibleCount++;
-                setTimeout(() => {
-                    card.style.opacity = '1';
-                    card.style.transform = 'translateY(0)';
-                }, 50);
-            } else {
-                card.style.opacity = '0';
-                card.style.transform = 'translateY(20px)';
-                setTimeout(() => {
-                    card.style.display = 'none';
-                }, 300);
-            }
-        });
-
-        if (comingSoon) {
-            if (visibleCount === 0) {
-                setTimeout(() => {
-                    comingSoon.style.display = 'block';
-                }, 300);
-            } else {
-                comingSoon.style.display = 'none';
-            }
-        }
-    });
-});
-
 // Copy Email Button
 const copyBtn = document.getElementById('copy-email');
 const emailText = document.getElementById('email-address').textContent;

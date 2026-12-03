@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300">
+  <defs>
+    <linearGradient id="cineBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#140E13"/>
+      <stop offset="55%" stop-color="#1D1319"/>
+      <stop offset="100%" stop-color="#2A191B"/>
+    </linearGradient>
+    <radialGradient id="spotlight" cx="72%" cy="32%" r="55%">
+      <stop offset="0%" stop-color="#C87740" stop-opacity="0.38"/>
+      <stop offset="50%" stop-color="#8C3B2B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#140E13" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldBtn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8D3B9"/>
+      <stop offset="100%" stop-color="#C87740"/>
+    </linearGradient>
+    <linearGradient id="poster1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E252D"/>
+      <stop offset="100%" stop-color="#8C4A32"/>
+    </linearGradient>
+    <linearGradient id="poster2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#222E3C"/>
+      <stop offset="100%" stop-color="#4A6B82"/>
+    </linearGradient>
+    <linearGradient id="poster3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#362A1E"/>
+      <stop offset="100%" stop-color="#B07A48"/>
+    </linearGradient>
+    <linearGradient id="heroBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#24161D"/>
+      <stop offset="60%" stop-color="#351E24"/>
+      <stop offset="100%" stop-color="#5C2D23"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Theater Backdrop -->
+  <rect width="600" height="300" fill="url(#cineBg)"/>
+  <rect width="600" height="300" fill="url(#spotlight)"/>
+
+  <!-- Subtle Film Grain / Cinema Bars -->
+  <rect x="0" y="0" width="600" height="44" fill="#0D080B" fill-opacity="0.82"/>
+  <line x1="0" y1="44" x2="600" y2="44" stroke="#E8D3B9" stroke-opacity="0.12" stroke-width="1"/>
+
+  <!-- Brand Logo -->
+  <rect x="22" y="12" width="22" height="20" rx="5" fill="url(#goldBtn)"/>
+  <polygon points="30,17 30,27 38,22" fill="#1D1319"/>
+  <text x="53" y="27" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="14" font-weight="800" letter-spacing="0.4" fill="#F5EDE2">Cine<tspan fill="#E8D3B9">Magic</tspan></text>
+
+  <!-- Mock Search Bar -->
+  <rect x="382" y="11" width="196" height="22" rx="11" fill="#FFFFFF" fill-opacity="0.07" stroke="#E8D3B9" stroke-opacity="0.18" stroke-width="1"/>
+  <circle cx="397" cy="22" r="4" fill="none" stroke="#BFB5BA" stroke-width="1.4"/>
+  <line x1="400" y1="25" x2="403" y2="28" stroke="#BFB5BA" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="410" y="25.5" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" fill="#BFB5BA">Search movies &amp; trailers...</text>
+
+  <!-- Featured Spotlight Hero Card -->
+  <rect x="22" y="58" width="556" height="126" rx="14" fill="url(#heroBanner)" stroke="#E8D3B9" stroke-opacity="0.18" stroke-width="1"/>
+  <!-- Cinematic Light Flare inside Hero -->
+  <circle cx="485" cy="112" r="78" fill="#E8D3B9" fill-opacity="0.12"/>
+  <circle cx="485" cy="112" r="44" fill="#C87740" fill-opacity="0.22"/>
+  <!-- Minimalist Reel / Scene Graphic -->
+  <rect x="404" y="72" width="156" height="98" rx="10" fill="#160E13" fill-opacity="0.65" stroke="#E8D3B9" stroke-opacity="0.2"/>
+  <circle cx="482" cy="121" r="24" fill="url(#goldBtn)" fill-opacity="0.92"/>
+  <polygon points="477,111 477,131 493,121" fill="#1D1319"/>
+
+  <!-- Hero Copy -->
+  <rect x="40" y="74" width="90" height="18" rx="9" fill="#C87740" fill-opacity="0.28" stroke="#E8D3B9" stroke-opacity="0.35" stroke-width="0.8"/>
+  <text x="85" y="86.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.8" fill="#E8D3B9">NOW FEATURED</text>
+
+  <text x="40" y="114" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">Midnight Horizon</text>
+  <text x="40" y="132" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" fill="#CFC4C9">Sci-Fi  •  Thriller  •  2h 18m  •  ★ 8.9</text>
+
+  <rect x="40" y="144" width="106" height="26" rx="13" fill="url(#goldBtn)"/>
+  <text x="93" y="160.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="700" fill="#1D1319">▶  Watch Trailer</text>
+
+  <rect x="156" y="144" width="84" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.08" stroke="#E8D3B9" stroke-opacity="0.25"/>
+  <text x="198" y="160.5" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="600" fill="#F5EDE2">+ Watchlist</text>
+
+  <!-- Bottom Movie Poster Strip -->
+  <text x="24" y="204" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.4" fill="#E8D3B9">TRENDING THIS WEEK</text>
+
+  <!-- Poster 1 -->
+  <rect x="22" y="214" width="174" height="68" rx="10" fill="url(#poster1)" stroke="#E8D3B9" stroke-opacity="0.16"/>
+  <text x="34" y="246" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Solaris Drift</text>
+  <text x="34" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="9" fill="#E8D3B9">★ 8.6  •  Adventure</text>
+
+  <!-- Poster 2 -->
+  <rect x="213" y="214" width="174" height="68" rx="10" fill="url(#poster2)" stroke="#E8D3B9" stroke-opacity="0.16"/>
+  <text x="225" y="246" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Neon Echoes</text>
+  <text x="225" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="9" fill="#D4E4F0">★ 8.4  •  Mystery</text>
+
+  <!-- Poster 3 -->
+  <rect x="404" y="214" width="174" height="68" rx="10" fill="url(#poster3)" stroke="#E8D3B9" stroke-opacity="0.16"/>
+  <text x="416" y="246" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Golden Reel</text>
+  <text x="416" y="262" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="9" fill="#F6EBDC">★ 9.1  •  Drama</text>
+</svg>
