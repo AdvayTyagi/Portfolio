@@ -16,6 +16,15 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 
+<script type="module">
+    import React from "https://esm.sh/react@18.3.1";
+    import { createRoot } from "https://esm.sh/react-dom@18.3.1/client";
+    import { Agentation } from "https://esm.sh/agentation?deps=react@18.3.1,react-dom@18.3.1";
+
+    const el = document.body.appendChild(document.createElement("div"));
+    createRoot(el).render(React.createElement(Agentation));
+</script>
+
 <body>
     <canvas id="bg-canvas"></canvas>
     <!-- Navbar -->
@@ -74,11 +83,6 @@
                     <p>My ultimate goal is to become a skilled software engineer and build impactful applications that
                         solve real-world problems. When I'm not coding, I'm constantly exploring new tech stacks and
                         honing my analytical skills.</p>
-                </div>
-                <div class="about-image-wrapper">
-                    <div class="glass-card image-card">
-                        <img src="./profile_pic.jpg" alt="Advay Tyagi" class="profile-img">
-                    </div>
                 </div>
             </div>
         </div>
